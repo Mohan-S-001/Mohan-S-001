@@ -39,10 +39,7 @@ Solidity • Ethereum • Polygon • Hardhat • Ethers.js
 - 📈 **Stock Price Prediction System**
 - 💰 **Personal Expense Tracker**
 
-## 📊 GitHub Stats
-
-![Mohan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohan-S-001&show_icons=true&theme=tokyonight)
 
 ## 📫 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL) • [LeetCode](YOUR_LEETCODE_URL)
+[LinkedIn](https://www.linkedin.com/in/mohan-s-19072007s/) • [LeetCode](https://leetcode.com/u/Mohan_S_J/)
