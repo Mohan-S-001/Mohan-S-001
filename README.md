@@ -1,5 +1,5 @@
 # Hi 👋, I'm Mohan S
-
+![Coding Animation](./assets/gif 1.gif)
 🎓 B.Tech Artificial Intelligence & Data Science  
 💻 Full Stack Developer | AI & ML Enthusiast | Blockchain Developer
 
