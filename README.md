@@ -1,5 +1,5 @@
-# Hi 👋, I'm Mohan S
-![Coding Animation](./assets/gif 1.gif)
+# Hi 👋, This is Mohan S
+
 🎓 B.Tech Artificial Intelligence & Data Science  
 💻 Full Stack Developer | AI & ML Enthusiast | Blockchain Developer
 
@@ -41,7 +41,7 @@ Solidity • Ethereum • Polygon • Hardhat • Ethers.js
 
 ## 📊 GitHub Stats
 
-![Mohan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohan_S_J&show_icons=true&theme=tokyonight)
+![Mohan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohan-S-001&show_icons=true&theme=tokyonight)
 
 ## 📫 Connect With Me
 
